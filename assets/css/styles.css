@@ -137,15 +137,7 @@ body {
     letter-spacing: -0.02em;
 }
 
-.logo-version {
-    padding: 4px 8px;
-    background-color: var(--accent-light);
-    color: var(--accent-primary);
-    border-radius: 6px;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.05em;
-}
+
 
 .header-actions {
     display: flex;
