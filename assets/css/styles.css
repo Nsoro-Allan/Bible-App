@@ -469,13 +469,6 @@ body {
     letter-spacing: -0.02em;
 }
 
-.welcome-text {
-    font-size: 18px;
-    color: var(--accent-primary);
-    font-weight: 600;
-    margin-bottom: 16px;
-}
-
 .welcome-subtitle {
     font-size: 16px;
     color: var(--text-secondary);
