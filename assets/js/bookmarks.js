@@ -773,7 +773,7 @@ async function loadDailyVerse(random = false) {
             const bookName = getBookName(data.verse.book_id);
             
             verseText.classList.remove('loading');
-            verseText.textContent = `"${data.verse.text}"`;
+            verseText.textContent = data.verse.text;
             verseReference.textContent = `${bookName} ${data.verse.chapter}:${data.verse.verse}`;
             
             // Show card
